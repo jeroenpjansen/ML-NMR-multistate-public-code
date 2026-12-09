@@ -1,0 +1,14 @@
+# macOS Finder and R session files
+.DS_Store
+.Rhistory
+.RData
+
+# Outputs written by run_example.R (see README): tables, figures, logs, compiled Stan models,
+# and the fits and summaries saved in data/ndmm. The input data and the preliminary fits in
+# data/ndmm stay tracked.
+logs/
+paper/
+stan/*.rds
+data/ndmm/*
+!data/ndmm/ndmm_*.rds
+!data/ndmm/fit_ndmm*_prev.rds
